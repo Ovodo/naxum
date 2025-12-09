@@ -1,0 +1,16 @@
+node_modules/
+.env
+cache/
+out/
+broadcast/
+deployments/*.json
+!deployments/.gitkeep
+*.swp
+*.swo
+.DS_Store
+coverage/
+coverage.json
+typechain/
+typechain-types/
+.vscode/
+.idea/
